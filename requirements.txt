@@ -2,3 +2,8 @@ streamlit
 zhipuai
 pandas
 openpyxl
+httpx
+pydantic
+pyjwt
+cachetools
+sniffio
